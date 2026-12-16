@@ -15,7 +15,7 @@ let package = Package(
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
-        .binaryTarget(name: "RadarKitCore", url: "https://github.com/darock-studio/radarkitcore/releases/download/1.0.5/RadarKitCore.xcframework.zip", checksum: "a75fdcebbca946577f7ff85e412fe0ef8d36ae43c433d021181df20e9abff1eb"),
+        .binaryTarget(name: "RadarKitCore", url: "https://github.com/darock-studio/radarkitcore/releases/download/1.0.6/RadarKitCore.xcframework.zip", checksum: "3e8547acf55ad55141b8be92ba3aa2f176eb1a20b91e0106e527b924d408a843"),
         .target(name: "_RadarKitCoreDependenciesWrapper", dependencies: [
             "DarockFoundation"
         ])
